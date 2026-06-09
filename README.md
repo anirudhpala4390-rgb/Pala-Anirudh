@@ -1,1 +1,1 @@
-# Pala-Anirudh
+# Anirudh pala
